@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS 2: Colours</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="css" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html" aria-current="page">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>CSS chapters</h3><ol><li><a data-id="css-01" href="chapter-01.html">Selectors</a></li><li><a data-id="css-02" href="chapter-02.html" aria-current="page">Colours</a></li><li><a data-id="css-03" href="chapter-03.html">Fonts and text</a></li><li><a data-id="css-04" href="chapter-04.html">Box model</a></li><li><a data-id="css-05" href="chapter-05.html">Classes</a></li><li><a data-id="css-06" href="chapter-06.html">Buttons and hover</a></li><li><a data-id="css-07" href="chapter-07.html">Flexbox</a></li><li><a data-id="css-08" href="chapter-08.html">Grid</a></li><li><a data-id="css-09" href="chapter-09.html">Mobile screens</a></li><li><a data-id="css-10" href="chapter-10.html">Mini project</a></li><li><a href="colours.html"><b>Colour guide</b></a></li></ol></aside>
+<article>
+  <h1>Colours</h1><p>CSS, chapter 2 of 10</p>
+  <h2>What it is</h2><p>color is for text, background is behind it.</p>
+  <h2>How it works</h2><p>Use names, hex, rgb or hsl. Keep one main colour, one accent and neutrals.</p>
+  <h2>Why it is used</h2><p>Colour sets mood and guides the eye.</p>
+  <h2>Common mistake</h2><p>Pale text on a pale background.</p>
+  <h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Example 1">&lt;style&gt;
+/* color is for text, background is behind it. */
+p { color: white; background: teal; }
+&lt;/style&gt;
+&lt;p&gt;Offer today&lt;/p&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="5" spellcheck="false" aria-label="Example 2">&lt;style&gt;
+div { background: linear-gradient(90deg, #4f46e5, #ec4899); color: white; padding: 20px; }
+&lt;/style&gt;
+&lt;div&gt;Gradient banner&lt;/div&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="10" spellcheck="false" aria-label="Longer example">&lt;style&gt;
+body { background: #f0fdf4; color: #14532d; }
+header { background: linear-gradient(120deg, #166534, #0d9488); color: white; padding: 24px; border-radius: 14px; }
+.note { background: rgb(251 191 36 / 30%); padding: 12px; border-left: 6px solid #d97706; }
+button { background: hsl(25 95% 53%); color: black; border: 0; padding: 12px 20px; }
+&lt;/style&gt;
+&lt;header&gt;&lt;h1&gt;Healthy Meals&lt;/h1&gt;&lt;/header&gt;
+&lt;p class=&quot;note&quot;&gt;Menu changes weekly.&lt;/p&gt;
+&lt;button&gt;See menu&lt;/button&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Use a hex code such as #7a1f5c.</p>
+  <label><input type="checkbox" class="done" data-id="css-02"> I finished this chapter</label>
+  <p><a class="btn" href="../css/chapter-01.html">Previous</a> <a class="btn" href="../css/chapter-03.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

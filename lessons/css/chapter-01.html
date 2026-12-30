@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS 1: Selectors</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="css" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html" aria-current="page">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>CSS chapters</h3><ol><li><a data-id="css-01" href="chapter-01.html" aria-current="page">Selectors</a></li><li><a data-id="css-02" href="chapter-02.html">Colours</a></li><li><a data-id="css-03" href="chapter-03.html">Fonts and text</a></li><li><a data-id="css-04" href="chapter-04.html">Box model</a></li><li><a data-id="css-05" href="chapter-05.html">Classes</a></li><li><a data-id="css-06" href="chapter-06.html">Buttons and hover</a></li><li><a data-id="css-07" href="chapter-07.html">Flexbox</a></li><li><a data-id="css-08" href="chapter-08.html">Grid</a></li><li><a data-id="css-09" href="chapter-09.html">Mobile screens</a></li><li><a data-id="css-10" href="chapter-10.html">Mini project</a></li><li><a href="colours.html"><b>Colour guide</b></a></li></ol></aside>
+<article>
+  <h1>Selectors</h1><p>CSS, chapter 1 of 10</p>
+  <h2>What is CSS?</h2><p>CSS (Cascading Style Sheets) controls how HTML looks: colour, type, spacing, layout and screen sizes. A rule has a selector, a property and a value. Cascading means several rules can apply, and specificity and order decide the winner.</p><h2>What it is</h2><p>A selector picks what to style.</p>
+  <h2>How it works</h2><p>Select by tag (p), class (.card) or id (#top). More specific selectors win; otherwise the later rule wins.</p>
+  <h2>Why it is used</h2><p>It decides which elements get a style.</p>
+  <h2>Common mistake</h2><p>Missing the dot before a class name.</p>
+  <h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Example 1">&lt;style&gt;
+/* A selector picks what to style. */
+h1 { color: navy; }
+&lt;/style&gt;
+&lt;h1&gt;Hello&lt;/h1&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Example 2">&lt;style&gt;
+#top { color: crimson; }
+p span { font-weight: bold; }
+&lt;/style&gt;
+&lt;h2 id=&quot;top&quot;&gt;By id&lt;/h2&gt;&lt;p&gt;A &lt;span&gt;nested&lt;/span&gt; word&lt;/p&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="14" spellcheck="false" aria-label="Longer example">&lt;style&gt;
+body { font-family: sans-serif; }
+h1 { color: #1e3a8a; }
+.lead { font-size: 20px; }
+#offer { background: #fef9c3; padding: 12px; }
+ul li { margin: 6px 0; }
+a:hover { color: crimson; }
+&lt;/style&gt;
+&lt;h1&gt;Coaching&lt;/h1&gt;
+&lt;p class=&quot;lead&quot;&gt;Grow step by step.&lt;/p&gt;
+&lt;p id=&quot;offer&quot;&gt;First session is a trial.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Plan&lt;/li&gt;&lt;li&gt;Practice&lt;/li&gt;&lt;/ul&gt;
+&lt;a href=&quot;#&quot;&gt;Read more&lt;/a&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Try another colour.</p>
+  <label><input type="checkbox" class="done" data-id="css-01"> I finished this chapter</label>
+  <p><a class="btn" href="../html/chapter-10.html">Previous</a> <a class="btn" href="../css/chapter-02.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

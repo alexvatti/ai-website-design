@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS 9: Mobile screens</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="css" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html" aria-current="page">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>CSS chapters</h3><ol><li><a data-id="css-01" href="chapter-01.html">Selectors</a></li><li><a data-id="css-02" href="chapter-02.html">Colours</a></li><li><a data-id="css-03" href="chapter-03.html">Fonts and text</a></li><li><a data-id="css-04" href="chapter-04.html">Box model</a></li><li><a data-id="css-05" href="chapter-05.html">Classes</a></li><li><a data-id="css-06" href="chapter-06.html">Buttons and hover</a></li><li><a data-id="css-07" href="chapter-07.html">Flexbox</a></li><li><a data-id="css-08" href="chapter-08.html">Grid</a></li><li><a data-id="css-09" href="chapter-09.html" aria-current="page">Mobile screens</a></li><li><a data-id="css-10" href="chapter-10.html">Mini project</a></li><li><a href="colours.html"><b>Colour guide</b></a></li></ol></aside>
+<article>
+  <h1>Mobile screens</h1><p>CSS, chapter 9 of 10</p>
+  <h2>What it is</h2><p>A media query changes styles on narrow screens.</p>
+  <h2>How it works</h2><p>The viewport meta tag is required, then rules inside @media apply only at matching widths.</p>
+  <h2>Why it is used</h2><p>Many visitors use phones.</p>
+  <h2>Common mistake</h2><p>Forgetting the viewport tag.</p>
+  <h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="7" spellcheck="false" aria-label="Example 1">&lt;style&gt;
+/* A media query changes styles on narrow screens. */
+body { background: white; }
+@media (max-width: 500px) { body { background: #ffe; } }
+&lt;/style&gt;
+&lt;p&gt;Resize to test&lt;/p&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="7" spellcheck="false" aria-label="Example 2">&lt;style&gt;
+.r { display: flex; gap: 8px; }
+.r div { flex: 1; background: #fbcfe8; padding: 16px; }
+@media (max-width: 500px) { .r { flex-direction: column; } }
+&lt;/style&gt;
+&lt;div class=&quot;r&quot;&gt;&lt;div&gt;One&lt;/div&gt;&lt;div&gt;Two&lt;/div&gt;&lt;/div&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="11" spellcheck="false" aria-label="Longer example">&lt;style&gt;
+.hero { display: flex; gap: 16px; padding: 24px; background: #fce7f3; }
+.hero div { flex: 1; }
+h1 { font-size: clamp(1.4rem, 6vw, 2.5rem); }
+img { max-width: 100%; }
+@media (max-width: 500px) {
+  .hero { flex-direction: column; text-align: center; }
+}
+&lt;/style&gt;
+&lt;section class=&quot;hero&quot;&gt;&lt;div&gt;&lt;h1&gt;Learn on any screen&lt;/h1&gt;&lt;p&gt;The columns stack on phones.&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;img src=&quot;assets/images/layout.svg&quot; alt=&quot;Layout&quot;&gt;&lt;/div&gt;&lt;/section&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Change the text size on mobile.</p>
+  <label><input type="checkbox" class="done" data-id="css-09"> I finished this chapter</label>
+  <p><a class="btn" href="../css/chapter-08.html">Previous</a> <a class="btn" href="../css/chapter-10.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

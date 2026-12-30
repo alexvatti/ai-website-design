@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript 8: Change styles</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="js" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html" aria-current="page">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>JavaScript chapters</h3><ol><li><a data-id="js-01" href="chapter-01.html">First script</a></li><li><a data-id="js-02" href="chapter-02.html">Variables</a></li><li><a data-id="js-03" href="chapter-03.html">Maths</a></li><li><a data-id="js-04" href="chapter-04.html">Conditions</a></li><li><a data-id="js-05" href="chapter-05.html">Functions</a></li><li><a data-id="js-06" href="chapter-06.html">Arrays and loops</a></li><li><a data-id="js-07" href="chapter-07.html">Click events</a></li><li><a data-id="js-08" href="chapter-08.html" aria-current="page">Change styles</a></li><li><a data-id="js-09" href="chapter-09.html">Read a form</a></li><li><a data-id="js-10" href="chapter-10.html">Mini project</a></li><li><a href="useful.html"><b>Ready-to-use code</b></a></li></ol></aside>
+<article>
+  <h1>Change styles</h1><p>JavaScript, chapter 8 of 10</p>
+  <h2>What it is</h2><p>JavaScript can change CSS.</p>
+  <h2>How it works</h2><p>element.classList.toggle("dark") is cleaner than setting many styles in code.</p>
+  <h2>Why it is used</h2><p>Themes and menus change without reloading.</p>
+  <h2>Common mistake</h2><p>Misspelling camelCase names such as backgroundColor.</p>
+  <h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Example 1">&lt;button id=&quot;b&quot;&gt;Dark mode&lt;/button&gt;
+&lt;script&gt;
+// JavaScript can change CSS.
+b.onclick = () =&gt; { document.body.style.background = &quot;#222&quot;; b.style.color = &quot;red&quot;; };
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="5" spellcheck="false" aria-label="Example 2">&lt;button id=&quot;b&quot;&gt;Show or hide&lt;/button&gt;&lt;p id=&quot;a&quot;&gt;Secret offer&lt;/p&gt;
+&lt;script&gt;
+b.onclick = () =&gt; a.hidden = !a.hidden;
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="12" spellcheck="false" aria-label="Longer example">&lt;style&gt;
+.big { font-size: 24px; }
+.night { background: #111827; color: #f9fafb; }
+&lt;/style&gt;
+&lt;div id=&quot;box&quot;&gt;&lt;p&gt;Reading comfort controls&lt;/p&gt;&lt;/div&gt;
+&lt;button id=&quot;size&quot;&gt;Bigger text&lt;/button&gt;
+&lt;button id=&quot;theme&quot;&gt;Night mode&lt;/button&gt;
+&lt;script&gt;
+size.onclick = () =&gt; box.classList.toggle(&quot;big&quot;);
+theme.onclick = () =&gt; box.classList.toggle(&quot;night&quot;);
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Make a second click reset it.</p>
+  <label><input type="checkbox" class="done" data-id="js-08"> I finished this chapter</label>
+  <p><a class="btn" href="../js/chapter-07.html">Previous</a> <a class="btn" href="../js/chapter-09.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

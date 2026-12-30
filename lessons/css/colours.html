@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS colour guide</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="css" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html" aria-current="page">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<p><a class="btn" href="chapter-01.html">Back to chapters</a></p><h1>CSS colour guide</h1><p>These meanings are common design conventions, not rules. Test that text is easy to read.</p><div class="swatches"><div style="background:#2563eb"><span>Blue<br>#2563eb<br>Trust: clinics and tech</span></div><div style="background:#15803d"><span>Green<br>#15803d<br>Growth: health and food</span></div><div style="background:#dc2626"><span>Red<br>#dc2626<br>Urgency: offers</span></div><div style="background:#ea580c"><span>Orange<br>#ea580c<br>Energy: buttons</span></div><div style="background:#7c3aed"><span>Purple<br>#7c3aed<br>Creativity: courses</span></div><div style="background:#db2777"><span>Pink<br>#db2777<br>Playful: fashion</span></div><div style="background:#fbbf24"><span>Gold<br>#fbbf24<br>Highlight: premium</span></div><div style="background:#1e1b4b"><span>Navy<br>#1e1b4b<br>Text and headers</span></div><div style="background:#6b7280"><span>Grey<br>#6b7280<br>Secondary text</span></div><div style="background:#fefce8"><span>Cream<br>#fefce8<br>Soft background</span></div></div><h2>Ways to write a colour</h2><table><tr><th>Format</th><th>Example</th><th>Benefit</th></tr><tr><td>Name</td><td>tomato</td><td>Easy to remember</td></tr><tr><td>Hex</td><td>#2563eb</td><td>Exact and common</td></tr><tr><td>RGB</td><td>rgb(37 99 235)</td><td>Mix red, green, blue</td></tr><tr><td>HSL</td><td>hsl(221 83% 53%)</td><td>Easy to make lighter or darker</td></tr><tr><td>Transparent</td><td>rgb(0 0 0 / 30%)</td><td>Overlays and shadows</td></tr></table><h2>Ready palettes</h2><table><tr><th>Business</th><th>Main</th><th>Button</th><th>Background</th></tr><tr><td>Coaching</td><td>#1e1b4b</td><td>#fbbf24</td><td>#f8fafc</td></tr><tr><td>Health</td><td>#166534</td><td>#0d9488</td><td>#f0fdf4</td></tr><tr><td>Food</td><td>#7c2d12</td><td>#ea580c</td><td>#fff7ed</td></tr></table><h3>Change a whole theme</h3><div class="play"><div><textarea class="code" rows="9" spellcheck="false" aria-label="Change a whole theme">&lt;style&gt;
+:root { --main:#1e1b4b; --btn:#fbbf24; --bg:#f8fafc; }
+body { background:var(--bg); color:var(--main); font-family:sans-serif; }
+.hero { background:linear-gradient(135deg,var(--main),#7c3aed); color:white; padding:24px; border-radius:16px; }
+button { background:var(--btn); border:0; padding:12px 20px; border-radius:30px; }
+&lt;/style&gt;
+&lt;div class=&quot;hero&quot;&gt;&lt;h2&gt;Grow your business&lt;/h2&gt;&lt;button&gt;Join now&lt;/button&gt;&lt;/div&gt;
+&lt;p&gt;Change the three colours at the top.&lt;/p&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

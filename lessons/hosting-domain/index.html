@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hosting and Domain</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="hosting-domain" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html" aria-current="page">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<h1>Hosting and Domain</h1><h2>The simple picture</h2><p>A domain is your shop’s address. Hosting is the shop building. Your website files are what is inside.</p><div class="flow"><span>Visitor types the domain</span><span>DNS finds the server</span><span>Host sends your files</span><span>Browser shows the page</span></div><h2>Domain words</h2><p></p><table><tr><th>Word</th><th>Meaning</th></tr><tr><td>Registrar</td><td>Company that sells domains</td></tr><tr><td>Extension</td><td>.com, .in, .org</td></tr><tr><td>Subdomain</td><td>shop.yourname.com</td></tr><tr><td>A record</td><td>Points a name to a server number</td></tr><tr><td>CNAME</td><td>Points a name to another name</td></tr><tr><td>HTTPS</td><td>Encrypted connection, shown in the address</td></tr></table><h2>Buy a domain</h2><ol><li>Choose a short, easy name</li><li>Avoid other businesses’ trademarks</li><li>Compare first-year and renewal prices</li><li>Register in your own name and email</li><li>Turn on auto-renew and two-step login</li></ol><h2>Hosting types</h2><table><tr><th>Type</th><th>Suits</th></tr><tr><td>Static</td><td>HTML, CSS and JS sites</td></tr><tr><td>Shared</td><td>Small sites with PHP or a database</td></tr><tr><td>VPS or cloud</td><td>Apps needing server control</td></tr></table><h2>Go live with Netlify</h2><ol><li>Create an account</li><li>Drag your folder into the manual deploy area</li><li>Test the free link</li><li>Add your domain in domain settings</li><li>Add the DNS records it shows at your registrar</li><li>Wait, sometimes up to 48 hours, then check HTTPS</li></ol><h2>Alternatives</h2><p>GitHub Pages and Cloudflare Pages also host static sites. Check current free-plan terms.</p><section id="whatsapp"><h2>Get messages on WhatsApp</h2>
+  <p>Enter a number with country code, digits only (India starts with 91).</p>
+  <label>WhatsApp number<input id="num" inputmode="numeric" placeholder="91XXXXXXXXXX"></label>
+  <label>Ready-made message<textarea id="msg" rows="2">Hi, I want to know more about your service.</textarea></label>
+  <button class="btn" id="make">Create link</button>
+  <p id="out" role="status"></p>
+</section>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

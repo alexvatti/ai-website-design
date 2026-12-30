@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ready-to-use JavaScript</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="js" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html" aria-current="page">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<p><a class="btn" href="chapter-01.html">Back to chapters</a></p><h1>Ready-to-use JavaScript</h1><p>Copy, then change the words. Use a countdown only for a real deadline.</p><h3>Mobile menu</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Mobile menu">&lt;button id=&quot;b&quot;&gt;Menu&lt;/button&gt;
+&lt;nav id=&quot;m&quot; hidden&gt;&lt;a href=&quot;#&quot;&gt;Home&lt;/a&gt; &lt;a href=&quot;#&quot;&gt;Contact&lt;/a&gt;&lt;/nav&gt;
+&lt;script&gt;
+b.onclick = () =&gt; m.hidden = !m.hidden;
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Form check</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Form check">&lt;input id=&quot;p&quot; placeholder=&quot;10-digit mobile&quot;&gt;
+&lt;button id=&quot;b&quot;&gt;Send&lt;/button&gt;&lt;p id=&quot;o&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+b.onclick = () =&gt; o.textContent = /^\d{10}$/.test(p.value) ? &quot;Looks good&quot; : &quot;Enter 10 digits&quot;;
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>FAQ (HTML only)</h3><div class="play"><div><textarea class="code" rows="2" spellcheck="false" aria-label="FAQ (HTML only)">&lt;details&gt;&lt;summary&gt;What are the timings?&lt;/summary&gt;&lt;p&gt;Add your timings here.&lt;/p&gt;&lt;/details&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Offer countdown</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Offer countdown">&lt;h3 id=&quot;o&quot;&gt;&lt;/h3&gt;
+&lt;script&gt;
+const end = Date.now() + 86400000; // one day from now
+setInterval(() =&gt; { const s = Math.floor((end - Date.now()) / 1000); o.textContent = `${Math.floor(s/3600)}h ${Math.floor(s%3600/60)}m ${s%60}s`; }, 1000);
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Dark mode</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Dark mode">&lt;button id=&quot;b&quot;&gt;Dark / light&lt;/button&gt;&lt;p&gt;Sample text&lt;/p&gt;
+&lt;style&gt;.dark { background:#111; color:#eee; }&lt;/style&gt;
+&lt;script&gt;
+b.onclick = () =&gt; document.body.classList.toggle(&quot;dark&quot;);
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

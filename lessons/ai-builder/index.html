@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build a website with AI</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="ai-builder" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html" aria-current="page">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<h1>Build your website with AI</h1>
+<p><a class="btn" href="#make-prompt">Make a prompt</a> <a class="btn" href="#new">10 steps: new site</a> <a class="btn" href="#steps">10 steps: existing site</a></p><h2>Never built a website? Start here</h2><ol><li><b>Write one sentence.</b> "I want people to ___." For example, book a free call.</li><li><b>Choose the type.</b> One offer means a landing page. A whole business means a website.</li><li><b>Gather material.</b> Name, services, real prices, photos, logo, phone number.</li><li><b>Get a free editor.</b> Install VS Code, then add the Live Server extension.</li><li><b>Make a folder.</b> Name it my-website.</li><li><b>Ask AI.</b> Open Claude and paste a prompt from below.</li><li><b>Answer its questions.</b> Give real facts. Say "I don’t know" when unsure.</li><li><b>Save the files.</b> Create index.html, style.css and script.js, then paste each code.</li><li><b>Preview.</b> Right-click index.html and choose Open with Live Server.</li><li><b>Take a screenshot.</b> Show AI what looks wrong.</li><li><b>Ask for one change.</b> For example, "make the button bigger on phones".</li><li><b>Test.</b> Open on a phone and click everything.</li><li><b>Publish.</b> Follow the Hosting and Domain page.</li><li><b>Share.</b> Send the link to a few people and ask what confused them.</li></ol><h2>Ideas to try</h2><table><tr><th>Idea</th><th>Type</th><th>Main button</th></tr><tr><td>Workshop registration</td><td>Landing page</td><td>Register</td></tr><tr><td>Tuition centre</td><td>Website</td><td>Call us</td></tr><tr><td>Home bakery</td><td>Landing page</td><td>Order on WhatsApp</td></tr><tr><td>Consultant profile</td><td>Website</td><td>Book a call</td></tr><tr><td>Wedding invitation</td><td>Landing page</td><td>View location</td></tr></table><h2>Full landing page prompt</h2><pre>I am a beginner. Build a landing page for a [free workshop] for [audience].
+Date and place: [details]. Goal: registrations on WhatsApp [number].
+Sections: headline, 3 benefits, about the speaker, schedule, questions, button.
+Colours: [colours]. Give index.html, style.css and script.js with comments.
+Do not invent reviews or numbers. Then tell me how to run it, step by step.</pre><h2>Follow-up prompts</h2><ul><li>"Explain this like I am new to coding."</li><li>"Change only the header. Keep everything else."</li><li>"Here is a screenshot. Fix the spacing on mobile."</li></ul><h2 id="make-prompt">1. Know the layout</h2>
+<div class="wire"><div>Header: logo and menu</div><div>Hero: headline, one line, main button</div><div>Services: 3 cards</div><div>About: your story and photo</div><div>Proof: real reviews only</div><div>Contact: form or WhatsApp</div><div>Footer: links and address</div></div>
+<h2>2. Write a good prompt</h2>
+<ul><li><b>Goal:</b> what the site should make visitors do.</li><li><b>Details:</b> business, audience and real facts.</li><li><b>Design:</b> colours, style and section order.</li><li><b>Rules:</b> separate files, mobile friendly, comments.</li><li><b>Check:</b> ask AI to question you when facts are missing.</li></ul>
+<h2>3. Give your inputs</h2>
+<label>Business name<input id="f-name"></label>
+<label>What you offer<input id="f-offer"></label>
+<label>Who it is for<input id="f-who"></label>
+<label>Main action<select id="f-goal"><option>Message on WhatsApp</option><option>Book a call</option><option>Register</option><option>Buy</option></select></label>
+<label>Style<select id="f-style"><option>Clean and modern</option><option>Warm and friendly</option><option>Bold and colourful</option><option>Elegant and minimal</option></select></label>
+<label>Main colours<input id="f-colour" placeholder="Navy and gold"></label>
+<button class="btn" id="build">Create my prompt</button>
+<textarea class="code" id="result" rows="14" readonly hidden aria-label="Your prompt"></textarea>
+<button id="copy" hidden>Copy prompt</button>
+<h2>4. Follow these steps</h2>
+<ol><li>Paste the prompt into Claude and answer its questions.</li><li>Save the three files in one folder.</li><li>Open with Live Server in VS Code.</li><li>Fix one thing at a time, with a screenshot.</li><li>Test on a phone, then <a href="../hosting-domain/index.html">put it online</a>.</li></ol>
+<h2>Ready-made prompts</h2><div id="promptList"></div><section id="new"><h2>How to create a new website using Claude AI: 10 steps</h2><p><b>Goal:</b> Turn your idea into a working website using HTML, CSS and JavaScript.</p><h3>10-step workflow</h3><div class="step"><h3>1. Decide the goal and main action</h3><ul><li>Write one sentence: who should do what.</li><li>Pick one main button.</li></ul><p><b>Example:</b> "Parents should message us for a free demo class."</p><p><b>Done when</b> you can say the goal in one sentence.</p></div><div class="step"><h3>2. Describe your visitor and their problem</h3><ul><li>Note who they are and what they need.</li><li>List questions they ask before choosing.</li></ul><p><b>Example:</b> "Busy parents who want to know timings and batch size."</p><p><b>Done when</b> you have 3 real visitor questions.</p></div><div class="step"><h3>3. List pages and sections</h3><ul><li>Choose a landing page or several pages.</li><li>Put sections in order.</li></ul><p><b>Example:</b> Headline, benefits, courses, about, questions, contact.</p><p><b>Done when</b> every section answers a visitor need.</p></div><div class="step"><h3>4. Collect text, photos and logo</h3><ul><li>Use material you own or may use.</li><li>Keep real prices, address and number ready.</li></ul><p><b>Example:</b> assets/images/logo.png</p><p><b>Done when</b> files are in one folder with clear names.</p></div><div class="step"><h3>5. Sketch the layout</h3><ul><li>Draw boxes on paper for phone and desktop.</li><li>Mark where the main button goes.</li></ul><p><b>Example:</b> Header, hero, three cards, footer.</p><p><b>Done when</b> a friend understands the sketch.</p></div><div class="step"><h3>6. Create your prompt</h3><ul><li>Use the master prompt below or the prompt maker above.</li><li>Fill every [bracket].</li></ul><p><b>Example:</b> Audience: parents of grade 8 to 10 students.</p><p><b>Done when</b> no bracket is left blank.</p></div><div class="step"><h3>7. Generate the three files</h3><ul><li>Ask for index.html, style.css and script.js.</li><li>Save them in one folder.</li></ul><p><b>Example:</b> my-website/index.html</p><p><b>Done when</b> the page opens without missing parts.</p></div><div class="step"><h3>8. Preview and fix one issue at a time</h3><ul><li>Open with Live Server in VS Code.</li><li>Send a screenshot and ask for one change.</li></ul><p><b>Example:</b> "On phones the button is cut off. Fix only that."</p><p><b>Done when</b> it matches your sketch.</p></div><div class="step"><h3>9. Test everything</h3><ul><li>Check phone and desktop.</li><li>Try links, buttons, forms and spelling.</li></ul><p><b>Example:</b> Send yourself a test enquiry.</p><p><b>Done when</b> another person can use it without help.</p></div><div class="step"><h3>10. Publish and connect your domain</h3><ul><li>Upload to a host and test the free link.</li><li>Connect the domain and check HTTPS.</li></ul><p><b>Example:</b> https://yourname.com</p><p><b>Done when</b> the site opens on mobile data.</p></div><h3>Master prompt</h3><pre>I am a beginner. Help me create a new website.
+Goal: [what visitors should do]
+Visitor and problem: [details]
+Pages and sections: [list]
+My text, logo and photos: [details]
+Layout sketch and colours: [details]
+Give separate index.html, style.css and script.js with comments.
+Make it mobile friendly. Do not invent facts or reviews.
+Ask me for missing details first, then explain how to run and publish it.</pre><button class="copy">Copy prompt</button></section><section id="steps"><h2>How to recreate an existing website using Claude AI: 10 steps</h2><p><b>Goal:</b> Use a reference website, recreate its design and functions, and make your changes.</p><p>Copy only a site you own or have permission to use. Do not reuse another business’s logo, photos or text.</p><h3>10-step workflow</h3><div class="step"><h3>1. Open the reference website</h3><ul><li>Explore pages, sections, menu and buttons.</li><li>Note what works well.</li></ul><p><b>Example:</b> Home has a banner, three cards and a contact form.</p><p><b>Done when</b> you have listed every page you need.</p></div><div class="step"><h3>2. Collect screenshots</h3><ul><li>Capture header, homepage, content and footer.</li><li>Capture phone view too.</li></ul><p><b>Example:</b> home-desktop.png, home-phone.png</p><p><b>Done when</b> every important section is captured.</p></div><div class="step"><h3>3. Identify required changes</h3><ul><li>Mark keep, remove, add or modify.</li></ul><p><b>Example:</b> "Remove the blog. Add a WhatsApp button."</p><p><b>Done when</b> you have a simple change list.</p></div><div class="step"><h3>4. Open Claude AI</h3><ul><li>Start a new conversation.</li><li>Say you want to recreate a site with changes.</li></ul><p><b>Example:</b> "I will share screenshots next."</p><p><b>Done when</b> your aim is stated.</p></div><div class="step"><h3>5. Share the reference</h3><ul><li>Give the URL and upload screenshots.</li><li>Claude may not be able to open the live page, so screenshots matter.</li></ul><p><b>Example:</b> "Analyse the layout before writing code."</p><p><b>Done when</b> the summary of sections is correct.</p></div><div class="step"><h3>6. Explain your changes</h3><ul><li>Cover logo, colours, images, text, menu and buttons.</li></ul><p><b>Example:</b> "Use navy and gold, with my logo."</p><p><b>Done when</b> each change is clear.</p></div><div class="step"><h3>7. Generate the code</h3><ul><li>Ask for index.html, style.css and script.js.</li><li>Keep the design while applying changes.</li></ul><p><b>Example:</b> my-copy/index.html</p><p><b>Done when</b> all files are saved.</p></div><div class="step"><h3>8. Run it locally</h3><ul><li>Open in VS Code with Live Server.</li><li>Compare side by side.</li></ul><p><b>Example:</b> Check spacing, fonts and order.</p><p><b>Done when</b> you have a list of differences.</p></div><div class="step"><h3>9. Correct with Claude</h3><ul><li>Share screenshots of your output.</li><li>Fix one group at a time.</li></ul><p><b>Example:</b> "The cards should sit in one row on desktop."</p><p><b>Done when</b> differences are resolved.</p></div><div class="step"><h3>10. Test and finalize</h3><ul><li>Check desktop, phone, links and forms.</li><li>Remove unused code and borrowed content.</li></ul><p><b>Example:</b> Tap every button on a phone.</p><p><b>Done when</b> it is ready to publish.</p></div><h3>Master prompt</h3><pre>I have an existing website that I want to recreate using HTML, CSS and JavaScript.
+
+I will provide:
+1. Reference website URL.
+2. Screenshots of the reference website.
+3. List of changes I want to make.
+
+Your task:
+1. Analyze the reference website&#x27;s design, layout and structure.
+2. Identify its major sections and components.
+3. Recreate the original design as closely as reasonably possible.
+4. Implement my requested changes without unnecessarily changing the existing design.
+5. Generate clean HTML, CSS and JavaScript in separate files.
+6. Make the website responsive for desktop and mobile.
+7. Ensure buttons, navigation and interactive elements work.
+8. Do not add unnecessary sections or features.
+9. Explain how to run the website locally.
+10. Work step by step. Do not proceed with major assumptions when information is missing.
+
+My priority is to preserve the reference website&#x27;s appearance while implementing my changes.</pre><button class="copy">Copy prompt</button></section>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

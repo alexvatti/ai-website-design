@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML 8: Video</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="html" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html" aria-current="page">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>HTML chapters</h3><ol><li><a data-id="html-01" href="chapter-01.html">Your first page</a></li><li><a data-id="html-02" href="chapter-02.html">Headings and paragraphs</a></li><li><a data-id="html-03" href="chapter-03.html">Links</a></li><li><a data-id="html-04" href="chapter-04.html">Images</a></li><li><a data-id="html-05" href="chapter-05.html">Lists</a></li><li><a data-id="html-06" href="chapter-06.html">Tables</a></li><li><a data-id="html-07" href="chapter-07.html">Forms</a></li><li><a data-id="html-08" href="chapter-08.html" aria-current="page">Video</a></li><li><a data-id="html-09" href="chapter-09.html">Page structure</a></li><li><a data-id="html-10" href="chapter-10.html">Mini project</a></li><li><a href="tags.html"><b>All common tags</b></a></li></ol></aside>
+<article>
+  <h1>Video</h1><p>HTML, chapter 8 of 10</p>
+  <h2>What it is</h2><p>controls adds play and pause buttons.</p>
+  <h2>How it works</h2><p>MP4 works widely. autoplay usually requires muted. poster sets the opening picture.</p>
+  <h2>Why it is used</h2><p>Video demonstrates a product or lesson.</p>
+  <h2>Common mistake</h2><p>Autoplay with sound, or very large files.</p>
+  <h2>What is what</h2><table><tr><th>Term</th><th>Meaning</th></tr><tr><td><code>&lt;video&gt;</code></td><td>video player</td></tr><tr><td><code>&lt;audio&gt;</code></td><td>sound player</td></tr><tr><td><code>controls</code></td><td>play buttons</td></tr><tr><td><code>poster</code></td><td>cover picture</td></tr><tr><td><code>&lt;iframe&gt;</code></td><td>another page inside yours</td></tr></table><h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="3" spellcheck="false" aria-label="Example 1">&lt;!-- controls adds play and pause buttons. --&gt;
+&lt;video src=&quot;assets/videos/intro.mp4&quot; controls width=&quot;300&quot;&gt;&lt;/video&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="2" spellcheck="false" aria-label="Example 2">&lt;video src=&quot;assets/videos/intro.mp4&quot; autoplay muted loop width=&quot;260&quot;&gt;&lt;/video&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 3</h3><div class="play"><div><textarea class="code" rows="2" spellcheck="false" aria-label="Example 3">&lt;a href=&quot;https://www.youtube.com/results?search_query=html+tutorial&quot; target=&quot;_blank&quot;&gt;Find HTML videos&lt;/a&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="12" spellcheck="false" aria-label="Longer example">&lt;h1&gt;Studio tour&lt;/h1&gt;
+&lt;p&gt;Press play to watch the sample clip.&lt;/p&gt;
+&lt;video controls width=&quot;320&quot; preload=&quot;metadata&quot;&gt;
+  &lt;source src=&quot;assets/videos/intro.mp4&quot; type=&quot;video/mp4&quot;&gt;
+  Your browser cannot play this video.
+&lt;/video&gt;
+&lt;h2&gt;In this video&lt;/h2&gt;
+&lt;ol&gt;
+  &lt;li&gt;A moving shape&lt;/li&gt;
+  &lt;li&gt;Replace it with your own clip&lt;/li&gt;
+&lt;/ol&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Add the muted attribute.</p>
+  <label><input type="checkbox" class="done" data-id="html-08"> I finished this chapter</label>
+  <p><a class="btn" href="../html/chapter-07.html">Previous</a> <a class="btn" href="../html/chapter-09.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

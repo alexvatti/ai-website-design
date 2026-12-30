@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript 1: First script</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="js" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html" aria-current="page">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>JavaScript chapters</h3><ol><li><a data-id="js-01" href="chapter-01.html" aria-current="page">First script</a></li><li><a data-id="js-02" href="chapter-02.html">Variables</a></li><li><a data-id="js-03" href="chapter-03.html">Maths</a></li><li><a data-id="js-04" href="chapter-04.html">Conditions</a></li><li><a data-id="js-05" href="chapter-05.html">Functions</a></li><li><a data-id="js-06" href="chapter-06.html">Arrays and loops</a></li><li><a data-id="js-07" href="chapter-07.html">Click events</a></li><li><a data-id="js-08" href="chapter-08.html">Change styles</a></li><li><a data-id="js-09" href="chapter-09.html">Read a form</a></li><li><a data-id="js-10" href="chapter-10.html">Mini project</a></li><li><a href="useful.html"><b>Ready-to-use code</b></a></li></ol></aside>
+<article>
+  <h1>First script</h1><p>JavaScript, chapter 1 of 10</p>
+  <h2>What is JavaScript?</h2><p>JavaScript is the programming language of the browser. It reacts to clicks and typing, changes content and styles, checks forms and fetches data. Put it in a .js file and link it before the closing body tag.</p><h2>What it is</h2><p>A script runs instructions in the browser.</p>
+  <h2>How it works</h2><p>The DOM is the browser's live model of the page. Scripts find elements and change them.</p>
+  <h2>Why it is used</h2><p>It makes a page respond.</p>
+  <h2>Common mistake</h2><p>Running a script before the element exists.</p>
+  <h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Example 1">&lt;p id=&quot;a&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+// A script runs instructions in the browser.
+document.getElementById(&quot;a&quot;).textContent = &quot;Hello&quot;;
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="2" spellcheck="false" aria-label="Example 2">&lt;button onclick=&quot;alert(&#x27;Hi&#x27;)&quot;&gt;Alert&lt;/button&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="10" spellcheck="false" aria-label="Longer example">&lt;h2&gt;Welcome card&lt;/h2&gt;
+&lt;p id=&quot;day&quot;&gt;&lt;/p&gt;
+&lt;p id=&quot;msg&quot;&gt;&lt;/p&gt;
+&lt;script&gt;
+const today = new Date();
+day.textContent = today.toDateString();
+msg.textContent = &quot;Glad you are here.&quot;;
+console.log(&quot;Page loaded&quot;);
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Show your name.</p>
+  <label><input type="checkbox" class="done" data-id="js-01"> I finished this chapter</label>
+  <p><a class="btn" href="../css/chapter-10.html">Previous</a> <a class="btn" href="../js/chapter-02.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

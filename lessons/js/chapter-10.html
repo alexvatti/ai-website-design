@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript 10: Mini project</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="js" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html" aria-current="page">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>JavaScript chapters</h3><ol><li><a data-id="js-01" href="chapter-01.html">First script</a></li><li><a data-id="js-02" href="chapter-02.html">Variables</a></li><li><a data-id="js-03" href="chapter-03.html">Maths</a></li><li><a data-id="js-04" href="chapter-04.html">Conditions</a></li><li><a data-id="js-05" href="chapter-05.html">Functions</a></li><li><a data-id="js-06" href="chapter-06.html">Arrays and loops</a></li><li><a data-id="js-07" href="chapter-07.html">Click events</a></li><li><a data-id="js-08" href="chapter-08.html">Change styles</a></li><li><a data-id="js-09" href="chapter-09.html">Read a form</a></li><li><a data-id="js-10" href="chapter-10.html" aria-current="page">Mini project</a></li><li><a href="useful.html"><b>Ready-to-use code</b></a></li></ol></aside>
+<article>
+  <h1>Mini project</h1><p>JavaScript, chapter 10 of 10</p>
+  <h2>What it is</h2><p>Build a simple counter.</p>
+  <h2>How it works</h2><p>State is a variable; after every change, update what the page shows.</p>
+  <h2>Why it is used</h2><p>It combines events, variables and page updates.</p>
+  <h2>Common mistake</h2><p>Changing the variable but not the screen.</p>
+  <h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="7" spellcheck="false" aria-label="Example 1">&lt;button id=&quot;b&quot;&gt;Orders: 0&lt;/button&gt;
+&lt;script&gt;
+// Build a simple counter.
+let n = 0;
+b.onclick = () =&gt; b.textContent = &quot;Orders: &quot; + ++n;
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="5" spellcheck="false" aria-label="Example 2">&lt;input id=&quot;t&quot;&gt;&lt;button id=&quot;b&quot;&gt;Add task&lt;/button&gt;&lt;ul id=&quot;l&quot;&gt;&lt;/ul&gt;
+&lt;script&gt;
+b.onclick = () =&gt; { const li = document.createElement(&quot;li&quot;); li.textContent = t.value; l.append(li); t.value = &quot;&quot;; };
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="22" spellcheck="false" aria-label="Longer example">&lt;input id=&quot;task&quot; placeholder=&quot;New task&quot;&gt;
+&lt;button id=&quot;add&quot;&gt;Add&lt;/button&gt;
+&lt;ul id=&quot;list&quot;&gt;&lt;/ul&gt;
+&lt;p id=&quot;left&quot;&gt;0 tasks left&lt;/p&gt;
+&lt;script&gt;
+function update() {
+  left.textContent = list.querySelectorAll(&quot;input:not(:checked)&quot;).length + &quot; tasks left&quot;;
+}
+add.onclick = () =&gt; {
+  const text = task.value.trim();
+  if (!text) return;
+  const li = document.createElement(&quot;li&quot;);
+  const box = document.createElement(&quot;input&quot;);
+  box.type = &quot;checkbox&quot;;
+  box.onchange = update;
+  li.append(box, &quot; &quot; + text);
+  list.append(li);
+  task.value = &quot;&quot;;
+  update();
+};
+&lt;/script&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Add a reset button.</p>
+  <label><input type="checkbox" class="done" data-id="js-10"> I finished this chapter</label>
+  <p><a class="btn" href="../js/chapter-09.html">Previous</a> <a class="btn" href="../ai-builder/index.html">Build with AI</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

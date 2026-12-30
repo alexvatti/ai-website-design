@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS 3: Fonts and text</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="css" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html" aria-current="page">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>CSS chapters</h3><ol><li><a data-id="css-01" href="chapter-01.html">Selectors</a></li><li><a data-id="css-02" href="chapter-02.html">Colours</a></li><li><a data-id="css-03" href="chapter-03.html" aria-current="page">Fonts and text</a></li><li><a data-id="css-04" href="chapter-04.html">Box model</a></li><li><a data-id="css-05" href="chapter-05.html">Classes</a></li><li><a data-id="css-06" href="chapter-06.html">Buttons and hover</a></li><li><a data-id="css-07" href="chapter-07.html">Flexbox</a></li><li><a data-id="css-08" href="chapter-08.html">Grid</a></li><li><a data-id="css-09" href="chapter-09.html">Mobile screens</a></li><li><a data-id="css-10" href="chapter-10.html">Mini project</a></li><li><a href="colours.html"><b>Colour guide</b></a></li></ol></aside>
+<article>
+  <h1>Fonts and text</h1><p>CSS, chapter 3 of 10</p>
+  <h2>What it is</h2><p>Set size, family and line spacing.</p>
+  <h2>How it works</h2><p>rem scales with the reader's settings; px is fixed. Keep lines around 45 to 80 characters.</p>
+  <h2>Why it is used</h2><p>Readable text keeps visitors on the page.</p>
+  <h2>Common mistake</h2><p>Using too many fonts.</p>
+  <h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Example 1">&lt;style&gt;
+/* Set size, family and line spacing. */
+p { font: 20px/1.6 Georgia, serif; }
+&lt;/style&gt;
+&lt;p&gt;Easy to read text.&lt;/p&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="5" spellcheck="false" aria-label="Example 2">&lt;style&gt;
+h2 { text-align: center; letter-spacing: 2px; }
+&lt;/style&gt;
+&lt;h2&gt;Centred title&lt;/h2&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="9" spellcheck="false" aria-label="Longer example">&lt;style&gt;
+body { font-family: Verdana, sans-serif; line-height: 1.7; }
+article { max-width: 60ch; margin: auto; }
+h1 { font-size: 2rem; line-height: 1.2; }
+.meta { font-size: .85rem; color: #555; }
+p:first-of-type { font-size: 1.15rem; }
+&lt;/style&gt;
+&lt;article&gt;&lt;h1&gt;Start small&lt;/h1&gt;&lt;p class=&quot;meta&quot;&gt;A short read&lt;/p&gt;&lt;p&gt;Pick one habit today.&lt;/p&gt;&lt;p&gt;Repeat it tomorrow, then review it at the end of the week.&lt;/p&gt;&lt;/article&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Make it 24px.</p>
+  <label><input type="checkbox" class="done" data-id="css-03"> I finished this chapter</label>
+  <p><a class="btn" href="../css/chapter-02.html">Previous</a> <a class="btn" href="../css/chapter-04.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

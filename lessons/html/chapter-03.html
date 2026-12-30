@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML 3: Links</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="html" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html" aria-current="page">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>HTML chapters</h3><ol><li><a data-id="html-01" href="chapter-01.html">Your first page</a></li><li><a data-id="html-02" href="chapter-02.html">Headings and paragraphs</a></li><li><a data-id="html-03" href="chapter-03.html" aria-current="page">Links</a></li><li><a data-id="html-04" href="chapter-04.html">Images</a></li><li><a data-id="html-05" href="chapter-05.html">Lists</a></li><li><a data-id="html-06" href="chapter-06.html">Tables</a></li><li><a data-id="html-07" href="chapter-07.html">Forms</a></li><li><a data-id="html-08" href="chapter-08.html">Video</a></li><li><a data-id="html-09" href="chapter-09.html">Page structure</a></li><li><a data-id="html-10" href="chapter-10.html">Mini project</a></li><li><a href="tags.html"><b>All common tags</b></a></li></ol></aside>
+<article>
+  <h1>Links</h1><p>HTML, chapter 3 of 10</p>
+  <h2>What it is</h2><p>The href attribute says where a link goes.</p>
+  <h2>How it works</h2><p>An address can be full (https://...) or relative (about.html). target="_blank" opens a new tab.</p>
+  <h2>Why it is used</h2><p>Links connect your pages and other sites.</p>
+  <h2>Common mistake</h2><p>A wrong folder path or letter case.</p>
+  <h2>What is what</h2><table><tr><th>Term</th><th>Meaning</th></tr><tr><td><code>&lt;a&gt;</code></td><td>link</td></tr><tr><td><code>href</code></td><td>destination</td></tr><tr><td><code>target</code></td><td>where it opens</td></tr><tr><td><code>mailto:</code></td><td>opens email</td></tr><tr><td><code>#id</code></td><td>jumps within a page</td></tr></table><h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="3" spellcheck="false" aria-label="Example 1">&lt;!-- The href attribute says where a link goes. --&gt;
+&lt;a href=&quot;https://wikipedia.org&quot; target=&quot;_blank&quot;&gt;Visit Wikipedia&lt;/a&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="2" spellcheck="false" aria-label="Example 2">&lt;a href=&quot;mailto:hello@example.com&quot;&gt;Email us&lt;/a&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 3</h3><div class="play"><div><textarea class="code" rows="4" spellcheck="false" aria-label="Example 3">&lt;a href=&quot;#end&quot;&gt;Jump down&lt;/a&gt;
+&lt;p&gt;...&lt;/p&gt;
+&lt;h3 id=&quot;end&quot;&gt;You arrived&lt;/h3&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="12" spellcheck="false" aria-label="Longer example">&lt;h1 id=&quot;top&quot;&gt;City Library&lt;/h1&gt;
+&lt;nav&gt;
+  &lt;a href=&quot;#books&quot;&gt;Books&lt;/a&gt; |
+  &lt;a href=&quot;#join&quot;&gt;Join&lt;/a&gt; |
+  &lt;a href=&quot;mailto:library@example.com&quot;&gt;Email&lt;/a&gt;
+&lt;/nav&gt;
+&lt;h2 id=&quot;books&quot;&gt;Books&lt;/h2&gt;
+&lt;p&gt;Stories, science and history.&lt;/p&gt;
+&lt;h2 id=&quot;join&quot;&gt;Join&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;tel:+910000000000&quot;&gt;Call the desk&lt;/a&gt; (sample number)&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;#top&quot;&gt;Back to top&lt;/a&gt;&lt;/p&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Link to a site you like.</p>
+  <label><input type="checkbox" class="done" data-id="html-03"> I finished this chapter</label>
+  <p><a class="btn" href="../html/chapter-02.html">Previous</a> <a class="btn" href="../html/chapter-04.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

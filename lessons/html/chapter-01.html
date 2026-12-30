@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML 1: Your first page</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="html" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html" aria-current="page">HTML</a>
+    <a href="../../lessons/css/chapter-01.html">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>HTML chapters</h3><ol><li><a data-id="html-01" href="chapter-01.html" aria-current="page">Your first page</a></li><li><a data-id="html-02" href="chapter-02.html">Headings and paragraphs</a></li><li><a data-id="html-03" href="chapter-03.html">Links</a></li><li><a data-id="html-04" href="chapter-04.html">Images</a></li><li><a data-id="html-05" href="chapter-05.html">Lists</a></li><li><a data-id="html-06" href="chapter-06.html">Tables</a></li><li><a data-id="html-07" href="chapter-07.html">Forms</a></li><li><a data-id="html-08" href="chapter-08.html">Video</a></li><li><a data-id="html-09" href="chapter-09.html">Page structure</a></li><li><a data-id="html-10" href="chapter-10.html">Mini project</a></li><li><a href="tags.html"><b>All common tags</b></a></li></ol></aside>
+<article>
+  <h1>Your first page</h1><p>HTML, chapter 1 of 10</p>
+  <h2>What is HTML?</h2><p>HTML (HyperText Markup Language) describes the structure and meaning of a web page. It is a markup language, not a programming language. You wrap content in tags such as &lt;p&gt;...&lt;/p&gt;; a tag with its content is an element, and extra settings like href are attributes. Your browser downloads the file and turns it into the page you see.</p><h2>What it is</h2><p>Every page has a head (settings) and a body (what you see).</p>
+  <h2>How it works</h2><p>The browser reads tags top to bottom. Most tags open and close, and they nest like boxes. doctype turns on modern standards mode.</p>
+  <h2>Why it is used</h2><p>Without it the browser has no structure to show.</p>
+  <h2>Common mistake</h2><p>Forgetting a closing tag.</p>
+  <h2>What is what</h2><table><tr><th>Term</th><th>Meaning</th></tr><tr><td><code>&lt;!doctype html&gt;</code></td><td>this is a modern page</td></tr><tr><td><code>&lt;html&gt;</code></td><td>wraps everything</td></tr><tr><td><code>&lt;head&gt;</code></td><td>settings and title, not shown on the page</td></tr><tr><td><code>&lt;body&gt;</code></td><td>everything visitors see</td></tr></table><h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="8" spellcheck="false" aria-label="Example 1">&lt;!-- Every page has a head (settings) and a body (what you see). --&gt;
+&lt;!doctype html&gt;
+&lt;html&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="4" spellcheck="false" aria-label="Example 2">&lt;title&gt;My Shop&lt;/title&gt;
+&lt;h1&gt;Welcome&lt;/h1&gt;
+&lt;p&gt;The title shows on the browser tab.&lt;/p&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 3</h3><div class="play"><div><textarea class="code" rows="3" spellcheck="false" aria-label="Example 3">&lt;!-- A comment is not shown --&gt;
+&lt;p&gt;Only this line appears.&lt;/p&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="14" spellcheck="false" aria-label="Longer example">&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;Ravi Tutorials&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Ravi Tutorials&lt;/h1&gt;
+  &lt;p&gt;Maths and science classes for grades 8 to 10.&lt;/p&gt;
+  &lt;h2&gt;Timings&lt;/h2&gt;
+  &lt;p&gt;Monday to Friday, 5 pm to 7 pm.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Change Hello to your business name.</p>
+  <label><input type="checkbox" class="done" data-id="html-01"> I finished this chapter</label>
+  <p> <a class="btn" href="../html/chapter-02.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>

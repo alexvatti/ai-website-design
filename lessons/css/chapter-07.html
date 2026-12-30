@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS 7: Flexbox</title>
+  <link rel="stylesheet" href="../../css/style.css"> <!-- one stylesheet for all pages -->
+</head>
+<body data-key="css" data-root="../../">
+  <!-- Top menu -->
+  <header><strong>AI Web Course</strong><nav>
+    <a href="../../index.html">Home</a>
+    <a href="../../lessons/html/chapter-01.html">HTML</a>
+    <a href="../../lessons/css/chapter-01.html" aria-current="page">CSS</a>
+    <a href="../../lessons/js/chapter-01.html">JavaScript</a>
+    <a href="../../lessons/hosting-domain/index.html">Hosting & Domain</a>
+    <a href="../../lessons/landing-vs-website/index.html">Website vs landing page</a>
+    <a href="../../lessons/ai-builder/index.html">AI Website</a>
+  </nav></header>
+
+  <!-- Page content -->
+  <main>
+<div class="layout">
+<aside><h3>CSS chapters</h3><ol><li><a data-id="css-01" href="chapter-01.html">Selectors</a></li><li><a data-id="css-02" href="chapter-02.html">Colours</a></li><li><a data-id="css-03" href="chapter-03.html">Fonts and text</a></li><li><a data-id="css-04" href="chapter-04.html">Box model</a></li><li><a data-id="css-05" href="chapter-05.html">Classes</a></li><li><a data-id="css-06" href="chapter-06.html">Buttons and hover</a></li><li><a data-id="css-07" href="chapter-07.html" aria-current="page">Flexbox</a></li><li><a data-id="css-08" href="chapter-08.html">Grid</a></li><li><a data-id="css-09" href="chapter-09.html">Mobile screens</a></li><li><a data-id="css-10" href="chapter-10.html">Mini project</a></li><li><a href="colours.html"><b>Colour guide</b></a></li></ol></aside>
+<article>
+  <h1>Flexbox</h1><p>CSS, chapter 7 of 10</p>
+  <h2>What it is</h2><p>Flex places items in a row with even gaps.</p>
+  <h2>How it works</h2><p>justify-content aligns along the row, align-items across it, flex-wrap allows new lines.</p>
+  <h2>Why it is used</h2><p>Menus and rows line up with little code.</p>
+  <h2>Common mistake</h2><p>Setting flex on the items instead of the parent.</p>
+  <h2>Examples with preview</h2>
+  <h3>Example 1</h3><div class="play"><div><textarea class="code" rows="6" spellcheck="false" aria-label="Example 1">&lt;style&gt;
+/* Flex places items in a row with even gaps. */
+nav { display: flex; gap: 20px; }
+&lt;/style&gt;
+&lt;nav&gt;&lt;a&gt;Home&lt;/a&gt;&lt;a&gt;About&lt;/a&gt;&lt;a&gt;Contact&lt;/a&gt;&lt;/nav&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Example 2</h3><div class="play"><div><textarea class="code" rows="5" spellcheck="false" aria-label="Example 2">&lt;style&gt;
+.c { display: flex; justify-content: center; align-items: center; height: 120px; background: #e0e7ff; }
+&lt;/style&gt;
+&lt;div class=&quot;c&quot;&gt;Perfectly centred&lt;/div&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div><h3>Longer example</h3><div class="play"><div><textarea class="code" rows="9" spellcheck="false" aria-label="Longer example">&lt;style&gt;
+nav { display: flex; justify-content: space-between; flex-wrap: wrap; background: #1e1b4b; color: white; padding: 14px; }
+nav div { display: flex; gap: 16px; }
+.cards { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.cards div { flex: 1 1 140px; background: #e0e7ff; padding: 20px; border-radius: 10px; }
+&lt;/style&gt;
+&lt;nav&gt;&lt;b&gt;Studio&lt;/b&gt;&lt;div&gt;&lt;span&gt;Home&lt;/span&gt;&lt;span&gt;Work&lt;/span&gt;&lt;span&gt;Contact&lt;/span&gt;&lt;/div&gt;&lt;/nav&gt;
+&lt;div class=&quot;cards&quot;&gt;&lt;div&gt;Design&lt;/div&gt;&lt;div&gt;Build&lt;/div&gt;&lt;div&gt;Support&lt;/div&gt;&lt;/div&gt;</textarea><button class="run">Run code</button></div><iframe sandbox="allow-scripts allow-modals allow-popups" title="Preview"></iframe></div>
+  <h2>Your practice</h2><p>Add justify-content: center.</p>
+  <label><input type="checkbox" class="done" data-id="css-07"> I finished this chapter</label>
+  <p><a class="btn" href="../css/chapter-06.html">Previous</a> <a class="btn" href="../css/chapter-08.html">Next chapter</a></p>
+</article>
+</div>
+  </main>
+
+  <script src="../../js/script.js"></script> <!-- one script for all pages -->
+</body>
+</html>
